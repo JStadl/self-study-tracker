@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1796233666895,
+ "updatedAt": 1796300926748,
  "items": {
   "micro-l1": {
    "done": "2026-11-13"
@@ -141,8 +141,8 @@
     "macro-p3": "2026-11-28",
     "macro-l8": "2026-11-29",
     "macro-l9": "2026-11-30",
-    "macro-p4": "2026-12-03",
-    "macro-l10": "2026-12-05",
+    "macro-p4": "2026-12-05",
+    "macro-l10": "2026-12-03",
     "macro-q1": "2026-12-07",
     "macro-l11": "2026-12-09",
     "macro-l12": "2026-12-10",
@@ -168,7 +168,46 @@
    }
   }
  },
- "order": {},
+ "order": {
+  "macro": [
+   "macro-l1",
+   "macro-l2",
+   "macro-l3",
+   "macro-p1",
+   "macro-l4",
+   "macro-l5",
+   "macro-p2",
+   "macro-l6",
+   "macro-l7",
+   "macro-p3",
+   "macro-l8",
+   "macro-l9",
+   "macro-l10",
+   "macro-p4",
+   "macro-q1",
+   "macro-l11",
+   "macro-l12",
+   "macro-l13",
+   "macro-p5",
+   "macro-l14",
+   "macro-l15",
+   "macro-l16",
+   "macro-p6",
+   "macro-l17",
+   "macro-l18",
+   "macro-q2",
+   "macro-l19",
+   "macro-l20",
+   "macro-l21",
+   "macro-p7",
+   "macro-l22",
+   "macro-l23",
+   "macro-l24",
+   "macro-p8",
+   "macro-l25",
+   "macro-q3"
+  ]
+ },
  "log": [
   {
    "t": "2026-11-13T10:58:02.125Z",
