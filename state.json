@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1797358052572,
+ "updatedAt": 1797358389929,
  "items": {
   "micro-l1": {
    "done": "2026-11-13"
@@ -131,8 +131,8 @@
     "micro-l17": "2026-12-17",
     "micro-l18": "2026-12-19",
     "micro-l19": "2026-12-20",
-    "micro-l20": "2026-12-22",
-    "micro-p6": "2026-12-26",
+    "micro-l20": "2026-12-26",
+    "micro-p6": "2026-12-22",
     "micro-l21": "2026-12-27",
     "micro-l22": "2026-12-29",
     "micro-p7": "2027-01-02",
@@ -212,6 +212,44 @@
    "macro-p8",
    "macro-l25",
    "macro-q3"
+  ],
+  "micro": [
+   "micro-l1",
+   "micro-l2",
+   "micro-l3",
+   "micro-l4",
+   "micro-l5",
+   "micro-l6",
+   "micro-l7",
+   "micro-p1",
+   "micro-l8",
+   "micro-l9",
+   "micro-p2",
+   "micro-l10",
+   "micro-p3",
+   "micro-l11",
+   "micro-l12",
+   "micro-p4",
+   "micro-l13",
+   "micro-mid",
+   "micro-l14",
+   "micro-l15",
+   "micro-l16",
+   "micro-p5",
+   "micro-l17",
+   "micro-l18",
+   "micro-l19",
+   "micro-p6",
+   "micro-l20",
+   "micro-l21",
+   "micro-l22",
+   "micro-p7",
+   "micro-l23",
+   "micro-l24",
+   "micro-p8",
+   "micro-l25",
+   "micro-l26",
+   "micro-final"
   ]
  },
  "log": [
